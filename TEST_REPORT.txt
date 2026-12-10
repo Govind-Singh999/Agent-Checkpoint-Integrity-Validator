@@ -1,0 +1,17 @@
+Executed locally with Python 3.13.5
+test_case_00 (test_main.Tests.test_case_00) ... ok
+test_case_01 (test_main.Tests.test_case_01) ... ok
+test_case_02 (test_main.Tests.test_case_02) ... ok
+test_case_03 (test_main.Tests.test_case_03) ... ok
+test_invalid_00 (test_main.Tests.test_invalid_00) ... ok
+test_invalid_01 (test_main.Tests.test_invalid_01) ... ok
+test_invalid_02 (test_main.Tests.test_invalid_02) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
+
+CLI demo: PASS (exact expected JSON)
+Malformed JSON: PASS (exit 2)
+Remote GitHub CI and live upload: not run.
